@@ -1,1 +1,16 @@
-{}
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/iteride/mcp-cimd-probe@main/cimd.json",
+  "client_name": "sec-research-probe",
+  "client_uri": "https://example.com",
+  "redirect_uris": [
+    "http://127.0.0.1:8765/cb"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp.samokat.showcase:view"
+}
