@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/iteride/mcp-cimd-probe@main/cimd.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/iteride/mcp-cimd-probe@main/cimd.json?v=3",
   "client_name": "sec-research-probe",
   "client_uri": "https://example.com",
   "redirect_uris": [
